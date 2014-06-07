@@ -10,3 +10,4 @@ Enjoy!
 
 Or add language specific plugins:
 - [Scala](https://github.com/derekwyatt/vim-scala)
+- [Go](https://github.com/jnwhiteh/vim-golang)
